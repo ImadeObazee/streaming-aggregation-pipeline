@@ -1,0 +1,9 @@
+{
+  "events_processed": 48462,
+  "windows_emitted": 60,
+  "late_events_dropped": 1071,
+  "late_event_pct": 2.14,
+  "idempotent_replay": true,
+  "window_seconds": 60,
+  "allowed_lateness_seconds": 20
+}
